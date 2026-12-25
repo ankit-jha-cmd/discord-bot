@@ -16,7 +16,7 @@ client.once("clientReady", () => {
 });
 
 client.on("messageCreate", async (message) => {
-  if (message.author.bot || !message.content) return; // skip bots and empty messages
+  if (message.author.bot || !message.content) return; 
 
   try {
     const response = await ai.models.generateContent({
